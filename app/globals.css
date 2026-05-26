@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;1,9..40,400&family=DM+Mono:wght@400;500&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #0e0f11;
+  --bg2: #161719;
+  --bg3: #1e1f22;
+  --bg4: #26272b;
+  --border: #2e2f33;
+  --border2: #3a3b40;
+  --text: #e8e9ec;
+  --text2: #9a9ba3;
+  --text3: #5a5b63;
+  --purple: #9b7ff4;
+  --purple-bg: #1e1a2e;
+  --purple-dim: #6b54d4;
+  --teal: #3ecf8e;
+  --teal-bg: #0f2420;
+  --amber: #f5a623;
+  --amber-bg: #241a08;
+  --blue: #5ba4f5;
+  --blue-bg: #0f1c2e;
+  --coral: #f06b4f;
+  --coral-bg: #231410;
+  --pink: #e87caa;
+  --pink-bg: #221018;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html, body { height: 100%; overflow: hidden; }
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 13px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 4px; }
+*:focus-visible { outline: 2px solid var(--purple); outline-offset: 2px; border-radius: 4px; }
+input, select, textarea {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 13px;
+  color: var(--text);
+  background: var(--bg2);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  transition: border-color 0.15s;
+}
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--purple); }
+input::placeholder { color: var(--text3); }
+select { cursor: pointer; color: var(--text2); }
+option { background: var(--bg2); }
